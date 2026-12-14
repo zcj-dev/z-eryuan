@@ -1,5 +1,5 @@
 /**
- * Z 二次元 · 设置逻辑（API 配置、预设、连接测试）
+ * z-eryuan · 设置逻辑（API 配置、预设、连接测试）
  */
 
 const zmlSettings = (() => {

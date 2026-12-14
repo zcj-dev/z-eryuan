@@ -1,5 +1,5 @@
 /**
- * Z 二次元 · UI 核心（浏览器原生 JS，无框架依赖）
+ * z-eryuan · UI 核心（浏览器原生 JS，无框架依赖）
  * 职责：消息气泡、Markdown 渲染、Toast、DID、DOM 可见性
  */
 
@@ -42,7 +42,7 @@ const zmlCore = (() => {
     if (timestamp) {
       const meta = document.createElement('div');
       meta.className = 'msg meta';
-      meta.textContent = (role === 'user' ? '用户' : 'Z 二次元') + ' · ' + new Date(timestamp).toLocaleTimeString();
+      meta.textContent = (role === 'user' ? '用户' : 'z-eryuan') + ' · ' + new Date(timestamp).toLocaleTimeString();
       wrap.appendChild(meta);
     }
     wrap.appendChild(msg);

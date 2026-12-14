@@ -1,5 +1,5 @@
 {
-  "productName": "Z 二次元",
+  "productName": "z-eryuan",
   "appId": "com.z.eryuan.desktop",
   "directories": {
     "output": "release"
@@ -23,6 +23,6 @@
     "oneClick": false,
     "allowToChangeInstallationDirectory": true,
     "createDesktopShortcut": "always",
-    "shortcutName": "Z 二次元"
+    "shortcutName": "z-eryuan"
   }
 }

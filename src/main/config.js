@@ -6,7 +6,7 @@ const DEFAULTS = Object.freeze({
   apiKey: '',
   model: '',
   temperature: 0.7,
-  systemPrompt: '你是 Z 二次元，一个直接、清晰、乐于助人的 AI 助手。'
+  systemPrompt: '你是 z-eryuan，一个直接、清晰、乐于助人的 AI 助手。'
 })
 
 const MAX_STRING_LENGTH = 16_384

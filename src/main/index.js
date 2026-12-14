@@ -22,7 +22,7 @@ function createWindow() {
     minHeight: 700,
     show: false,
     backgroundColor: '#f5f5f3',
-    title: 'Z 二次元',
+    title: 'z-eryuan',
     icon: path.join(__dirname, '../../build/icon.png'),
     autoHideMenuBar: true,
     webPreferences: {
@@ -90,7 +90,7 @@ function registerIpc() {
     if (typeof contents !== 'string' || contents.length > 20_000_000) throw new Error('导出数据无效或过大')
     const result = await dialog.showSaveDialog(mainWindow, {
       title: '导出对话',
-      defaultPath: path.join(app.getPath('documents'), `Z-二次元-对话-${new Date().toISOString().slice(0, 10)}.json`),
+      defaultPath: path.join(app.getPath('documents'), `z-eryuan-对话-${new Date().toISOString().slice(0, 10)}.json`),
       filters: [{ name: 'JSON', extensions: ['json'] }]
     })
     if (result.canceled || !result.filePath) return { saved: false }

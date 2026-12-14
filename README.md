@@ -1,8 +1,9 @@
-# Z 二次元 (Z Eryuan)
+# z-eryuan
 
 你自己的云端 API 套壳桌面应用。接入自有算力端点，对话数据在本机，模型你自选。
 
 [![GitHub release](https://img.shields.io/github/v/release/zcj-dev/z-eryuan)](https://github.com/zcj-dev/z-eryuan/releases)
+[![CI](https://github.com/zcj-dev/z-eryuan/actions/workflows/ci.yml/badge.svg)](https://github.com/zcj-dev/z-eryuan/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Electron](https://img.shields.io/badge/electron-31.x-4F8CFF.svg)](https://www.electronjs.org/)
 
@@ -10,7 +11,7 @@
 
 ## 项目简介
 
-**Z 二次元** 是一个极简的云端 API 桌面套壳应用，基于 Electron 构建。
+**z-eryuan** 是一个极简的云端 API 桌面套壳应用，基于 Electron 构建。
 
 它不绑定任何官方模型，也不主动联网。你只需在「设置」里填入你自己的云端 API 端点（Base URL）、API Key 和模型名称，即可把它变成**你私有的对话客户端**。所有配置仅保存在本机，不会上传到任何服务器。
 
@@ -42,14 +43,14 @@
 双击以下文件，用默认浏览器打开即可：
 
 ```
-C:\Users\chan\Desktop\z-eryuan\src\renderer\index.html
+src/renderer/index.html
 ```
 
 ### 方式二：Electron 桌面应用
 
 ```powershell
 # 进入项目目录
-cd C:\Users\chan\Desktop\z-eryuan
+cd z-eryuan
 
 # 安装依赖
 npm install
@@ -61,11 +62,11 @@ npm start
 ### 方式三：打包 Windows 安装包
 
 ```powershell
-cd C:\Users\chan\Desktop\z-eryuan
+cd z-eryuan
 npm run pack
 ```
 
-输出到 `release/` 目录，安装后桌面会创建 `Z 二次元` 快捷方式。
+输出到 `release/` 目录，安装后桌面会创建 `z-eryuan` 快捷方式。
 
 ---
 
