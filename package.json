@@ -30,7 +30,7 @@
     "test": "node tests/smoke.test.js && node --test tests/logic.test.js"
   },
   "devDependencies": {
-    "electron": "^31.0.0",
+    "electron": "^42.11.16",
     "electron-builder": "^25.1.8"
   },
   "allowScripts": {
