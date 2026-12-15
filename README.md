@@ -139,8 +139,11 @@ z-eryuan/
 # 安装依赖
 npm install
 
-# 运行冒烟测试
+# 测试（冒烟 + 16 个离线逻辑测试：配置校验、密钥脱敏、payload 校验、fetch 桩代理）
 npm test
+
+# 只跑逻辑测试
+node --test tests/logic.test.js
 
 # 启动应用
 npm start
