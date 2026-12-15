@@ -27,7 +27,7 @@
     "dev": "electron .",
     "pack": "electron-builder --win --x64 --publish never",
     "pack:dir": "electron-builder --dir --win --x64 --publish never",
-    "test": "node tests/smoke.test.js"
+    "test": "node tests/smoke.test.js && node --test tests/logic.test.js"
   },
   "devDependencies": {
     "electron": "^31.0.0",
