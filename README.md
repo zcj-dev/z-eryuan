@@ -4,6 +4,7 @@
 
 [![GitHub release](https://img.shields.io/github/v/release/zcj-dev/z-eryuan)](https://github.com/zcj-dev/z-eryuan/releases)
 [![CI](https://github.com/zcj-dev/z-eryuan/actions/workflows/ci.yml/badge.svg)](https://github.com/zcj-dev/z-eryuan/actions/workflows/ci.yml)
+[![Secret Scan](https://github.com/zcj-dev/z-eryuan/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/zcj-dev/z-eryuan/actions/workflows/secret-scan.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Electron](https://img.shields.io/badge/electron-31.x-4F8CFF.svg)](https://www.electronjs.org/)
 
