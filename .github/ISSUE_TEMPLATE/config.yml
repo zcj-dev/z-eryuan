@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/zcj-dev/z-eryuan/discussions
+    about: 在 GitHub Discussions 中提问和交流
+  - name: Email
+    url: mailto:jzc181068@gmail.com
+    about: 私密或敏感问题请发送邮件
